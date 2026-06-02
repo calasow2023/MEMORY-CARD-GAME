@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Match - Dark Neon Gaming</title>
+  <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <header>
+            <h1>Memory Match</h1>
+            <p class="subtitle">FIND ALL MATCHING PAIRS</p>
+        </header>
+
+        <div class="score-board">
+            <div class="stat-box">
+                <i class="fas fa-trophy icon-blue"></i>
+                <div>
+                    <span class="label">Score</span>
+                    <span id="score">0</span>
+                </div>
+            </div>
+            <div class="stat-box">
+                <i class="fas fa-clock icon-purple"></i>
+                <div>
+                    <span class="label">Time</span>
+                    <span id="timer">00:00</span>
+                </div>
+            </div>
+            <button id="restart-btn"><i class="fas fa-redo"></i> Restart</button>
+        </div>
+
+        <div class="game-board" id="board">
+            </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
